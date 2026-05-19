@@ -34,6 +34,7 @@ public:
     }
 };
 
+
 class RekeningBank_Konvensional : public RekeningBank {
 public:
     RekeningBank_Konvensional(string nama, double saldo)
@@ -61,7 +62,7 @@ public:
     }
 };
 
-/
+
 int main() {
     vector<RekeningBank*> rekening = {
         new RekeningBank_Syariah("Aisyah", 3000000),
@@ -80,7 +81,7 @@ int main() {
         cout << endl;
     }
 
-    
+    // Bersihkan memori
     for (RekeningBank* rek : rekening) delete rek;
 
     return 0;
