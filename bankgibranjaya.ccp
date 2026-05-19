@@ -12,7 +12,7 @@ public:
     RekeningBank(string nama, double saldo) 
         : namaNasabah(nama), saldo(saldo) {}
 
-    // Pure virtual function
+   
     virtual void potongAdmin() = 0;
 
     void tampilInfo() {
@@ -22,3 +22,4 @@ public:
 
     virtual ~RekeningBank() {}
 };
+
